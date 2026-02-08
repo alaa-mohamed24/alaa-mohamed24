@@ -38,7 +38,7 @@
 ### 🛠 Tech Stack
 
 ```python
-lily = {
+alaa = {
   "languages": ["Python", "SQL"],
   "data_analysis": [
     "pandas",
